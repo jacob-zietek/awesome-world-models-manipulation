@@ -50,4 +50,5 @@ If you want to add a paper, rearrange papers, or create a new category, please [
 
 ## Other useful Awesome lists
 
+- Awesome Embodied AI [[repo](https://github.com/fendouai/awesome-embodied-ai)]
 - Awesome World Models for Autonomous Driving [[code](https://github.com/LMD0311/Awesome-World-Model)] 
